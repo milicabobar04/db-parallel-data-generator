@@ -1,0 +1,1226 @@
+2026-05-25 22:19:11 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'fakultet'
+2026-05-25 22:19:11 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:19:12 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 22:19:12 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:19:13 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 22:19:13 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 22:19:13 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 22:19:13 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 20000 redova
+2026-05-25 22:19:13 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 20000 redova
+2026-05-25 22:19:13 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 20000 redova
+2026-05-25 22:19:14 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/20000 redova...
+2026-05-25 22:19:14 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/20000 redova...
+2026-05-25 22:19:15 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 5000/20000 redova...
+2026-05-25 22:19:15 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/20000 redova...
+2026-05-25 22:19:15 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/20000 redova...
+2026-05-25 22:19:16 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 10000/20000 redova...
+2026-05-25 22:19:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/20000 redova...
+2026-05-25 22:19:16 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/20000 redova...
+2026-05-25 22:19:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/20000 redova...
+2026-05-25 22:19:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 3718ms
+2026-05-25 22:19:16 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 15000/20000 redova...
+2026-05-25 22:19:17 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/20000 redova...
+2026-05-25 22:19:17 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:17 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 3848ms
+2026-05-25 22:19:17 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 20000/20000 redova...
+2026-05-25 22:19:17 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:17 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] ✔ Završeno za 4363ms
+2026-05-25 22:19:17 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 22:19:17 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 22:19:17 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 20000 redova
+2026-05-25 22:19:17 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 20000 redova
+2026-05-25 22:19:18 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 5000/20000 redova...
+2026-05-25 22:19:18 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 5000/20000 redova...
+2026-05-25 22:19:18 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 10000/20000 redova...
+2026-05-25 22:19:19 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 15000/20000 redova...
+2026-05-25 22:19:19 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 10000/20000 redova...
+2026-05-25 22:19:20 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 20000/20000 redova...
+2026-05-25 22:19:20 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:20 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] ✔ Završeno za 2559ms
+2026-05-25 22:19:20 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 15000/20000 redova...
+2026-05-25 22:19:21 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 20000/20000 redova...
+2026-05-25 22:19:21 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:21 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] ✔ Završeno za 3478ms
+2026-05-25 22:19:21 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 22:19:21 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 22:19:21 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 20000 redova
+2026-05-25 22:19:21 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 20000 redova
+2026-05-25 22:19:21 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 20000 redova
+2026-05-25 22:19:21 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 5000/20000 redova...
+2026-05-25 22:19:21 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 5000/20000 redova...
+2026-05-25 22:19:21 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 5000/20000 redova...
+2026-05-25 22:19:22 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 10000/20000 redova...
+2026-05-25 22:19:22 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 10000/20000 redova...
+2026-05-25 22:19:22 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 10000/20000 redova...
+2026-05-25 22:19:22 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 15000/20000 redova...
+2026-05-25 22:19:23 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 15000/20000 redova...
+2026-05-25 22:19:23 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 15000/20000 redova...
+2026-05-25 22:19:23 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 20000/20000 redova...
+2026-05-25 22:19:23 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:23 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] ✔ Završeno za 2307ms
+2026-05-25 22:19:23 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 20000/20000 redova...
+2026-05-25 22:19:23 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:23 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] ✔ Završeno za 2752ms
+2026-05-25 22:19:23 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 20000/20000 redova...
+2026-05-25 22:19:23 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Sacuvano 20000 PK redova u cache
+2026-05-25 22:19:23 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] ✔ Završeno za 2914ms
+2026-05-25 22:19:23 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 22:21:20 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'postgres'
+2026-05-25 22:21:20 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:21:21 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 22:21:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:21:22 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 22:21:22 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-1] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 0, SQLState: 42P01
+2026-05-25 22:21:22 [pool-1-thread-3] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 0, SQLState: 42P01
+2026-05-25 22:21:22 [pool-1-thread-3] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - ERROR: relation "smjer_seq" does not exist
+  Position: 16
+2026-05-25 22:21:22 [pool-1-thread-1] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - ERROR: relation "ucionica_seq" does not exist
+  Position: 16
+2026-05-25 22:21:22 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [smjer] ✘ Greška: could not extract ResultSet [ERROR: relation "smjer_seq" does not exist
+  Position: 16] [select nextval('smjer_SEQ')]
+org.hibernate.exception.SQLGrammarException: could not extract ResultSet [ERROR: relation "smjer_seq" does not exist
+  Position: 16] [select nextval('smjer_SEQ')]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:72)
+	at org.hibernate.id.enhanced.SequenceStructure$1.getNextValue(SequenceStructure.java:102)
+	at org.hibernate.id.enhanced.PooledOptimizer.generate(PooledOptimizer.java:76)
+	at org.hibernate.id.enhanced.SequenceStyleGenerator.generate(SequenceStyleGenerator.java:555)
+	at org.hibernate.id.IdentifierGenerator.generate(IdentifierGenerator.java:147)
+	at org.hibernate.event.internal.AbstractSaveEventListener.generateId(AbstractSaveEventListener.java:153)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:124)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "smjer_seq" does not exist
+  Position: 16
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:61)
+	... 18 common frames omitted
+2026-05-25 22:21:22 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [ucionica] ✘ Greška: could not extract ResultSet [ERROR: relation "ucionica_seq" does not exist
+  Position: 16] [select nextval('ucionica_SEQ')]
+org.hibernate.exception.SQLGrammarException: could not extract ResultSet [ERROR: relation "ucionica_seq" does not exist
+  Position: 16] [select nextval('ucionica_SEQ')]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:72)
+	at org.hibernate.id.enhanced.SequenceStructure$1.getNextValue(SequenceStructure.java:102)
+	at org.hibernate.id.enhanced.PooledOptimizer.generate(PooledOptimizer.java:76)
+	at org.hibernate.id.enhanced.SequenceStyleGenerator.generate(SequenceStyleGenerator.java:555)
+	at org.hibernate.id.IdentifierGenerator.generate(IdentifierGenerator.java:147)
+	at org.hibernate.event.internal.AbstractSaveEventListener.generateId(AbstractSaveEventListener.java:153)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:124)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "ucionica_seq" does not exist
+  Position: 16
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:61)
+	... 18 common frames omitted
+2026-05-25 22:21:22 [pool-1-thread-2] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 0, SQLState: 42P01
+2026-05-25 22:21:22 [pool-1-thread-2] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - ERROR: relation "profesor_seq" does not exist
+  Position: 16
+2026-05-25 22:21:22 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [profesor] ✘ Greška: could not extract ResultSet [ERROR: relation "profesor_seq" does not exist
+  Position: 16] [select nextval('profesor_SEQ')]
+org.hibernate.exception.SQLGrammarException: could not extract ResultSet [ERROR: relation "profesor_seq" does not exist
+  Position: 16] [select nextval('profesor_SEQ')]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:72)
+	at org.hibernate.id.enhanced.SequenceStructure$1.getNextValue(SequenceStructure.java:102)
+	at org.hibernate.id.enhanced.PooledOptimizer.generate(PooledOptimizer.java:76)
+	at org.hibernate.id.enhanced.SequenceStyleGenerator.generate(SequenceStyleGenerator.java:555)
+	at org.hibernate.id.IdentifierGenerator.generate(IdentifierGenerator.java:147)
+	at org.hibernate.event.internal.AbstractSaveEventListener.generateId(AbstractSaveEventListener.java:153)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:124)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "profesor_seq" does not exist
+  Position: 16
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:61)
+	... 18 common frames omitted
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 22:21:22 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [predmet] ✘ Greška: Nema PK vrijednosti za tabelu 'profesor'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'profesor'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:21:22 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [student] ✘ Greška: Nema PK vrijednosti za tabelu 'smjer'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'smjer'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 22:21:22 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 20000 redova
+2026-05-25 22:21:22 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [raspored] ✘ Greška: Nema PK vrijednosti za tabelu 'predmet'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'predmet'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:21:22 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [student_predmet] ✘ Greška: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:21:22 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [ispit] ✘ Greška: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:21:22 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 22:23:47 [main] ERROR org.example.Main - Greška: null,  message from server: "Host '192.168.100.19' is not allowed to connect to this MySQL server"
+java.sql.SQLException: null,  message from server: "Host '192.168.100.19' is not allowed to connect to this MySQL server"
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at org.example.Main.main(Main.java:39)
+2026-05-25 22:24:50 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'fakultet'
+2026-05-25 22:24:50 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:24:50 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 22:24:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:24:51 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 22:24:51 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 22:24:51 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 22:24:51 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 50000 redova
+2026-05-25 22:24:51 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 50000 redova
+2026-05-25 22:24:51 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 50000 redova
+2026-05-25 22:24:51 [pool-1-thread-2] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 1062, SQLState: 23000
+2026-05-25 22:24:51 [pool-1-thread-2] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - Duplicate entry 'kurt.klocko@gmail.com' for key 'profesor.email'
+2026-05-25 22:24:51 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [profesor] ✘ Greška: could not execute statement [Duplicate entry 'kurt.klocko@gmail.com' for key 'profesor.email'] [insert into profesor (email,ime,kabinet,prezime,titula) values (?,?,?,?,?)]
+org.hibernate.exception.ConstraintViolationException: could not execute statement [Duplicate entry 'kurt.klocko@gmail.com' for key 'profesor.email'] [insert into profesor (email,ime,kabinet,prezime,titula) values (?,?,?,?,?)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2868)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:386)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:300)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:219)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:134)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'kurt.klocko@gmail.com' for key 'profesor.email'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 26 common frames omitted
+2026-05-25 22:24:52 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/50000 redova...
+2026-05-25 22:24:52 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/50000 redova...
+2026-05-25 22:24:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/50000 redova...
+2026-05-25 22:24:53 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/50000 redova...
+2026-05-25 22:24:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/50000 redova...
+2026-05-25 22:24:53 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/50000 redova...
+2026-05-25 22:24:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/50000 redova...
+2026-05-25 22:24:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/50000 redova...
+2026-05-25 22:24:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 25000/50000 redova...
+2026-05-25 22:24:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 25000/50000 redova...
+2026-05-25 22:24:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 30000/50000 redova...
+2026-05-25 22:24:55 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 30000/50000 redova...
+2026-05-25 22:24:55 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 35000/50000 redova...
+2026-05-25 22:24:55 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 35000/50000 redova...
+2026-05-25 22:24:55 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 40000/50000 redova...
+2026-05-25 22:24:55 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 40000/50000 redova...
+2026-05-25 22:24:55 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 45000/50000 redova...
+2026-05-25 22:24:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 45000/50000 redova...
+2026-05-25 22:24:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 50000/50000 redova...
+2026-05-25 22:24:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 50000 PK redova u cache
+2026-05-25 22:24:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 5057ms
+2026-05-25 22:24:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 50000/50000 redova...
+2026-05-25 22:24:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 50000 PK redova u cache
+2026-05-25 22:24:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 5250ms
+2026-05-25 22:24:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 22:24:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 22:24:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 50000 redova
+2026-05-25 22:24:56 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 50000 redova
+2026-05-25 22:24:56 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [predmet] ✘ Greška: Nema PK vrijednosti za tabelu 'profesor'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'profesor'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:24:56 [pool-1-thread-2] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 1062, SQLState: 23000
+2026-05-25 22:24:56 [pool-1-thread-2] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - Duplicate entry '4365/2020' for key 'student.broj_indeksa'
+2026-05-25 22:24:56 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [student] ✘ Greška: could not execute statement [Duplicate entry '4365/2020' for key 'student.broj_indeksa'] [insert into student (broj_indeksa,datum_rodjenja,email,godina_upisa,ime,prezime,smjer_id) values (?,?,?,?,?,?,?)]
+org.hibernate.exception.ConstraintViolationException: could not execute statement [Duplicate entry '4365/2020' for key 'student.broj_indeksa'] [insert into student (broj_indeksa,datum_rodjenja,email,godina_upisa,ime,prezime,smjer_id) values (?,?,?,?,?,?,?)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2868)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:386)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:300)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:219)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:134)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '4365/2020' for key 'student.broj_indeksa'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 26 common frames omitted
+2026-05-25 22:24:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 22:24:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 22:24:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 50000 redova
+2026-05-25 22:24:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 50000 redova
+2026-05-25 22:24:56 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 50000 redova
+2026-05-25 22:24:56 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [raspored] ✘ Greška: Nema PK vrijednosti za tabelu 'predmet'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'predmet'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:24:56 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [student_predmet] ✘ Greška: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:24:56 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [ispit] ✘ Greška: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:122)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 22:24:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 22:30:41 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'fakultet'
+2026-05-25 22:30:41 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:30:41 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 22:30:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:30:42 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 22:30:42 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 22:30:42 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 22:30:42 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 50000 redova
+2026-05-25 22:30:42 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 50000 redova
+2026-05-25 22:30:42 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 50000 redova
+2026-05-25 22:30:43 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/50000 redova...
+2026-05-25 22:30:43 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/50000 redova...
+2026-05-25 22:30:44 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 5000/50000 redova...
+2026-05-25 22:30:44 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/50000 redova...
+2026-05-25 22:30:44 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/50000 redova...
+2026-05-25 22:30:45 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 10000/50000 redova...
+2026-05-25 22:30:45 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/50000 redova...
+2026-05-25 22:30:45 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/50000 redova...
+2026-05-25 22:30:45 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/50000 redova...
+2026-05-25 22:30:45 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 15000/50000 redova...
+2026-05-25 22:30:45 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 25000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 25000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 20000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 30000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 30000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 35000/50000 redova...
+2026-05-25 22:30:46 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 25000/50000 redova...
+2026-05-25 22:30:47 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 35000/50000 redova...
+2026-05-25 22:30:47 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 40000/50000 redova...
+2026-05-25 22:30:47 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 40000/50000 redova...
+2026-05-25 22:30:47 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 30000/50000 redova...
+2026-05-25 22:30:47 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 45000/50000 redova...
+2026-05-25 22:30:47 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 45000/50000 redova...
+2026-05-25 22:30:48 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 50000/50000 redova...
+2026-05-25 22:30:48 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 50000 PK redova u cache
+2026-05-25 22:30:48 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 5702ms
+2026-05-25 22:30:48 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 35000/50000 redova...
+2026-05-25 22:30:48 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 50000/50000 redova...
+2026-05-25 22:30:48 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 50000 PK redova u cache
+2026-05-25 22:30:48 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 6093ms
+2026-05-25 22:30:48 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 40000/50000 redova...
+2026-05-25 22:30:49 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 45000/50000 redova...
+2026-05-25 22:30:49 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 50000/50000 redova...
+2026-05-25 22:30:49 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Sacuvano 50000 PK redova u cache
+2026-05-25 22:30:49 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] ✔ Završeno za 7214ms
+2026-05-25 22:30:49 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 22:30:49 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 22:30:49 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 50000 redova
+2026-05-25 22:30:49 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 50000 redova
+2026-05-25 22:30:50 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 5000/50000 redova...
+2026-05-25 22:30:50 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 5000/50000 redova...
+2026-05-25 22:30:50 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 10000/50000 redova...
+2026-05-25 22:30:51 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 15000/50000 redova...
+2026-05-25 22:30:51 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 10000/50000 redova...
+2026-05-25 22:30:51 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 20000/50000 redova...
+2026-05-25 22:30:52 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 15000/50000 redova...
+2026-05-25 22:30:52 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 25000/50000 redova...
+2026-05-25 22:30:52 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 30000/50000 redova...
+2026-05-25 22:30:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 20000/50000 redova...
+2026-05-25 22:30:53 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 35000/50000 redova...
+2026-05-25 22:30:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 25000/50000 redova...
+2026-05-25 22:30:53 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 40000/50000 redova...
+2026-05-25 22:30:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 45000/50000 redova...
+2026-05-25 22:30:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 30000/50000 redova...
+2026-05-25 22:30:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 50000/50000 redova...
+2026-05-25 22:30:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Sacuvano 50000 PK redova u cache
+2026-05-25 22:30:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] ✔ Završeno za 5025ms
+2026-05-25 22:30:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 35000/50000 redova...
+2026-05-25 22:30:55 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 40000/50000 redova...
+2026-05-25 22:30:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 45000/50000 redova...
+2026-05-25 22:30:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 50000/50000 redova...
+2026-05-25 22:30:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Sacuvano 50000 PK redova u cache
+2026-05-25 22:30:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] ✔ Završeno za 7075ms
+2026-05-25 22:30:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 22:30:56 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 22:30:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 50000 redova
+2026-05-25 22:30:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 50000 redova
+2026-05-25 22:30:56 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 50000 redova
+2026-05-25 22:30:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 5000/50000 redova...
+2026-05-25 22:30:57 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 5000/50000 redova...
+2026-05-25 22:30:57 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 5000/50000 redova...
+2026-05-25 22:30:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 10000/50000 redova...
+2026-05-25 22:30:58 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 10000/50000 redova...
+2026-05-25 22:30:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 10000/50000 redova...
+2026-05-25 22:30:58 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 15000/50000 redova...
+2026-05-25 22:30:58 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 20000/50000 redova...
+2026-05-25 22:30:58 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 15000/50000 redova...
+2026-05-25 22:30:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 15000/50000 redova...
+2026-05-25 22:30:59 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 25000/50000 redova...
+2026-05-25 22:30:59 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 20000/50000 redova...
+2026-05-25 22:30:59 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 20000/50000 redova...
+2026-05-25 22:30:59 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 30000/50000 redova...
+2026-05-25 22:30:59 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 25000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 35000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 25000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 30000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 40000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 30000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 45000/50000 redova...
+2026-05-25 22:31:00 [pool-1-thread-3] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 1062, SQLState: 23000
+2026-05-25 22:31:00 [pool-1-thread-3] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - Duplicate entry '47631-30404' for key 'student_predmet.PRIMARY'
+2026-05-25 22:31:01 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [student_predmet] ✘ Greška: could not execute statement [Duplicate entry '47631-30404' for key 'student_predmet.PRIMARY'] [insert into student_predmet (predmet_id,student_id) values (?,?)]
+org.hibernate.exception.ConstraintViolationException: could not execute statement [Duplicate entry '47631-30404' for key 'student_predmet.PRIMARY'] [insert into student_predmet (predmet_id,student_id) values (?,?)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:108)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:40)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:52)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2873)
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:104)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:632)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:499)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:363)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1403)
+	at org.hibernate.internal.SessionImpl.flush(SessionImpl.java:1389)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:78)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '47631-30404' for key 'student_predmet.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 20 common frames omitted
+2026-05-25 22:31:01 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 35000/50000 redova...
+2026-05-25 22:31:01 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 35000/50000 redova...
+2026-05-25 22:31:01 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 40000/50000 redova...
+2026-05-25 22:31:01 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 40000/50000 redova...
+2026-05-25 22:31:02 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 45000/50000 redova...
+2026-05-25 22:31:02 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 45000/50000 redova...
+2026-05-25 22:31:02 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 50000/50000 redova...
+2026-05-25 22:31:02 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Sacuvano 50000 PK redova u cache
+2026-05-25 22:31:02 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] ✔ Završeno za 5840ms
+2026-05-25 22:31:02 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 50000/50000 redova...
+2026-05-25 22:31:02 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Sacuvano 50000 PK redova u cache
+2026-05-25 22:31:02 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] ✔ Završeno za 6166ms
+2026-05-25 22:31:02 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 22:47:52 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'fakultet'
+2026-05-25 22:47:52 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:47:52 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 22:47:52 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:47:53 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 22:47:53 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 22:47:53 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 22:47:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 50000 redova
+2026-05-25 22:47:53 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 50000 redova
+2026-05-25 22:47:53 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 50000 redova
+2026-05-25 22:47:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/50000 redova...
+2026-05-25 22:47:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/50000 redova...
+2026-05-25 22:47:55 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 5000/50000 redova...
+2026-05-25 22:47:55 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/50000 redova...
+2026-05-25 22:47:55 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/50000 redova...
+2026-05-25 22:47:55 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 10000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 15000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 25000/50000 redova...
+2026-05-25 22:47:56 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 25000/50000 redova...
+2026-05-25 22:47:57 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 20000/50000 redova...
+2026-05-25 22:47:57 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 30000/50000 redova...
+2026-05-25 22:47:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 30000/50000 redova...
+2026-05-25 22:47:57 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 35000/50000 redova...
+2026-05-25 22:47:57 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 25000/50000 redova...
+2026-05-25 22:47:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 35000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 40000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 40000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 30000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 45000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 45000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 50000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 35000/50000 redova...
+2026-05-25 22:47:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 50000 PK redova u cache
+2026-05-25 22:47:58 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 5643ms
+2026-05-25 22:47:59 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 50000/50000 redova...
+2026-05-25 22:47:59 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 50000 PK redova u cache
+2026-05-25 22:47:59 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 5927ms
+2026-05-25 22:47:59 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 40000/50000 redova...
+2026-05-25 22:47:59 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 45000/50000 redova...
+2026-05-25 22:48:00 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 50000/50000 redova...
+2026-05-25 22:48:00 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Sacuvano 50000 PK redova u cache
+2026-05-25 22:48:00 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] ✔ Završeno za 7038ms
+2026-05-25 22:48:00 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 22:48:00 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 22:48:00 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 50000 redova
+2026-05-25 22:48:00 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 50000 redova
+2026-05-25 22:48:00 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 5000/50000 redova...
+2026-05-25 22:48:01 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 5000/50000 redova...
+2026-05-25 22:48:01 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 10000/50000 redova...
+2026-05-25 22:48:02 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 15000/50000 redova...
+2026-05-25 22:48:02 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 10000/50000 redova...
+2026-05-25 22:48:02 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 20000/50000 redova...
+2026-05-25 22:48:03 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 15000/50000 redova...
+2026-05-25 22:48:03 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 25000/50000 redova...
+2026-05-25 22:48:03 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 30000/50000 redova...
+2026-05-25 22:48:03 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 20000/50000 redova...
+2026-05-25 22:48:04 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 35000/50000 redova...
+2026-05-25 22:48:04 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 25000/50000 redova...
+2026-05-25 22:48:04 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 40000/50000 redova...
+2026-05-25 22:48:04 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 45000/50000 redova...
+2026-05-25 22:48:05 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 30000/50000 redova...
+2026-05-25 22:48:05 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 50000/50000 redova...
+2026-05-25 22:48:05 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Sacuvano 50000 PK redova u cache
+2026-05-25 22:48:05 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] ✔ Završeno za 5008ms
+2026-05-25 22:48:05 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 35000/50000 redova...
+2026-05-25 22:48:06 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 40000/50000 redova...
+2026-05-25 22:48:06 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 45000/50000 redova...
+2026-05-25 22:48:07 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 50000/50000 redova...
+2026-05-25 22:48:07 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Sacuvano 50000 PK redova u cache
+2026-05-25 22:48:07 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] ✔ Završeno za 7125ms
+2026-05-25 22:48:07 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 22:48:07 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 22:48:07 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 50000 redova
+2026-05-25 22:48:07 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 50000 redova
+2026-05-25 22:48:07 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 50000 redova
+2026-05-25 22:48:08 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 5000/50000 redova...
+2026-05-25 22:48:08 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 5000/50000 redova...
+2026-05-25 22:48:08 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 5000/50000 redova...
+2026-05-25 22:48:08 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 10000/50000 redova...
+2026-05-25 22:48:09 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 10000/50000 redova...
+2026-05-25 22:48:09 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 10000/50000 redova...
+2026-05-25 22:48:09 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 15000/50000 redova...
+2026-05-25 22:48:09 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 20000/50000 redova...
+2026-05-25 22:48:09 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 15000/50000 redova...
+2026-05-25 22:48:09 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 15000/50000 redova...
+2026-05-25 22:48:10 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 25000/50000 redova...
+2026-05-25 22:48:10 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 20000/50000 redova...
+2026-05-25 22:48:10 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 20000/50000 redova...
+2026-05-25 22:48:10 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 30000/50000 redova...
+2026-05-25 22:48:11 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 25000/50000 redova...
+2026-05-25 22:48:11 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 35000/50000 redova...
+2026-05-25 22:48:11 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 25000/50000 redova...
+2026-05-25 22:48:11 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 40000/50000 redova...
+2026-05-25 22:48:11 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 30000/50000 redova...
+2026-05-25 22:48:11 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 30000/50000 redova...
+2026-05-25 22:48:12 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 45000/50000 redova...
+2026-05-25 22:48:12 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 35000/50000 redova...
+2026-05-25 22:48:12 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 50000/50000 redova...
+2026-05-25 22:48:12 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Sacuvano 50000 PK redova u cache
+2026-05-25 22:48:12 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] ✔ Završeno za 5065ms
+2026-05-25 22:48:12 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 35000/50000 redova...
+2026-05-25 22:48:12 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 40000/50000 redova...
+2026-05-25 22:48:13 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 40000/50000 redova...
+2026-05-25 22:48:13 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 45000/50000 redova...
+2026-05-25 22:48:13 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 45000/50000 redova...
+2026-05-25 22:48:13 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 50000/50000 redova...
+2026-05-25 22:48:13 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Sacuvano 50000 PK redova u cache
+2026-05-25 22:48:13 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] ✔ Završeno za 6355ms
+2026-05-25 22:48:14 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 50000/50000 redova...
+2026-05-25 22:48:14 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Sacuvano 50000 PK redova u cache
+2026-05-25 22:48:14 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] ✔ Završeno za 6693ms
+2026-05-25 22:48:14 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 22:49:43 [main] ERROR org.example.Main - Greška: null,  message from server: "Host '192.168.100.19' is not allowed to connect to this MySQL server"
+java.sql.SQLException: null,  message from server: "Host '192.168.100.19' is not allowed to connect to this MySQL server"
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at org.example.Main.main(Main.java:39)
+2026-05-25 22:55:15 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'fakultet'
+2026-05-25 22:55:17 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 22:55:17 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 22:55:18 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:55:18 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 22:55:18 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 22:55:18 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 22:55:18 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 20000 redova
+2026-05-25 22:55:18 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 20000 redova
+2026-05-25 22:55:18 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 20000 redova
+2026-05-25 22:56:01 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/20000 redova...
+2026-05-25 22:56:02 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/20000 redova...
+2026-05-25 22:56:07 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 5000/20000 redova...
+2026-05-25 22:56:44 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/20000 redova...
+2026-05-25 22:56:46 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/20000 redova...
+2026-05-25 22:56:53 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 10000/20000 redova...
+2026-05-25 22:57:21 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/20000 redova...
+2026-05-25 22:57:24 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/20000 redova...
+2026-05-25 22:57:34 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 15000/20000 redova...
+2026-05-25 22:57:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/20000 redova...
+2026-05-25 22:57:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 20000 PK redova u cache
+2026-05-25 22:57:54 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 156418ms
+2026-05-25 22:57:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/20000 redova...
+2026-05-25 22:57:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 20000 PK redova u cache
+2026-05-25 22:57:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 159253ms
+2026-05-25 22:58:08 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 20000/20000 redova...
+2026-05-25 22:58:08 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Sacuvano 20000 PK redova u cache
+2026-05-25 22:58:08 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] ✔ Završeno za 169712ms
+2026-05-25 22:58:08 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 22:58:08 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 22:58:08 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 20000 redova
+2026-05-25 22:58:08 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 20000 redova
+2026-05-25 22:58:36 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 5000/20000 redova...
+2026-05-25 22:58:43 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 5000/20000 redova...
+2026-05-25 22:59:06 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 10000/20000 redova...
+2026-05-25 22:59:18 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 10000/20000 redova...
+2026-05-25 22:59:36 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 15000/20000 redova...
+2026-05-25 22:59:52 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 15000/20000 redova...
+2026-05-25 23:00:07 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 20000/20000 redova...
+2026-05-25 23:00:07 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 23:00:07 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] ✔ Završeno za 119248ms
+2026-05-25 23:00:25 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 20000/20000 redova...
+2026-05-25 23:00:26 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Sacuvano 20000 PK redova u cache
+2026-05-25 23:00:26 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] ✔ Završeno za 137794ms
+2026-05-25 23:00:26 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 23:00:26 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 23:00:26 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 20000 redova
+2026-05-25 23:00:26 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 20000 redova
+2026-05-25 23:00:26 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 20000 redova
+2026-05-25 23:00:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 5000/20000 redova...
+2026-05-25 23:01:00 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 5000/20000 redova...
+2026-05-25 23:01:01 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 5000/20000 redova...
+2026-05-25 23:01:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 10000/20000 redova...
+2026-05-25 23:01:33 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 10000/20000 redova...
+2026-05-25 23:01:36 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 10000/20000 redova...
+2026-05-25 23:01:57 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 15000/20000 redova...
+2026-05-25 23:02:07 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 15000/20000 redova...
+2026-05-25 23:02:12 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 15000/20000 redova...
+2026-05-25 23:02:28 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 20000/20000 redova...
+2026-05-25 23:02:28 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 23:02:28 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] ✔ Završeno za 122167ms
+2026-05-25 23:02:40 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 20000/20000 redova...
+2026-05-25 23:02:40 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Sacuvano 20000 PK redova u cache
+2026-05-25 23:02:40 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] ✔ Završeno za 134087ms
+2026-05-25 23:02:45 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 20000/20000 redova...
+2026-05-25 23:02:45 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Sacuvano 20000 PK redova u cache
+2026-05-25 23:02:45 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] ✔ Završeno za 139189ms
+2026-05-25 23:02:45 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 23:04:15 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'postgres'
+2026-05-25 23:04:15 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:04:15 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 23:04:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 23:04:16 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 23:04:16 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-1] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 0, SQLState: 42P01
+2026-05-25 23:04:16 [pool-1-thread-3] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 0, SQLState: 42P01
+2026-05-25 23:04:16 [pool-1-thread-1] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - ERROR: relation "ucionica_seq" does not exist
+  Position: 16
+2026-05-25 23:04:16 [pool-1-thread-3] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - ERROR: relation "smjer_seq" does not exist
+  Position: 16
+2026-05-25 23:04:16 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [ucionica] ✘ Greška: could not extract ResultSet [ERROR: relation "ucionica_seq" does not exist
+  Position: 16] [select nextval('ucionica_SEQ')]
+org.hibernate.exception.SQLGrammarException: could not extract ResultSet [ERROR: relation "ucionica_seq" does not exist
+  Position: 16] [select nextval('ucionica_SEQ')]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:72)
+	at org.hibernate.id.enhanced.SequenceStructure$1.getNextValue(SequenceStructure.java:102)
+	at org.hibernate.id.enhanced.PooledOptimizer.generate(PooledOptimizer.java:76)
+	at org.hibernate.id.enhanced.SequenceStyleGenerator.generate(SequenceStyleGenerator.java:555)
+	at org.hibernate.id.IdentifierGenerator.generate(IdentifierGenerator.java:147)
+	at org.hibernate.event.internal.AbstractSaveEventListener.generateId(AbstractSaveEventListener.java:153)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:124)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "ucionica_seq" does not exist
+  Position: 16
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:61)
+	... 18 common frames omitted
+2026-05-25 23:04:16 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [smjer] ✘ Greška: could not extract ResultSet [ERROR: relation "smjer_seq" does not exist
+  Position: 16] [select nextval('smjer_SEQ')]
+org.hibernate.exception.SQLGrammarException: could not extract ResultSet [ERROR: relation "smjer_seq" does not exist
+  Position: 16] [select nextval('smjer_SEQ')]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:72)
+	at org.hibernate.id.enhanced.SequenceStructure$1.getNextValue(SequenceStructure.java:102)
+	at org.hibernate.id.enhanced.PooledOptimizer.generate(PooledOptimizer.java:76)
+	at org.hibernate.id.enhanced.SequenceStyleGenerator.generate(SequenceStyleGenerator.java:555)
+	at org.hibernate.id.IdentifierGenerator.generate(IdentifierGenerator.java:147)
+	at org.hibernate.event.internal.AbstractSaveEventListener.generateId(AbstractSaveEventListener.java:153)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:124)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "smjer_seq" does not exist
+  Position: 16
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:61)
+	... 18 common frames omitted
+2026-05-25 23:04:16 [pool-1-thread-2] WARN  o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 0, SQLState: 42P01
+2026-05-25 23:04:16 [pool-1-thread-2] ERROR o.h.e.jdbc.spi.SqlExceptionHelper - ERROR: relation "profesor_seq" does not exist
+  Position: 16
+2026-05-25 23:04:16 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [profesor] ✘ Greška: could not extract ResultSet [ERROR: relation "profesor_seq" does not exist
+  Position: 16] [select nextval('profesor_SEQ')]
+org.hibernate.exception.SQLGrammarException: could not extract ResultSet [ERROR: relation "profesor_seq" does not exist
+  Position: 16] [select nextval('profesor_SEQ')]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:72)
+	at org.hibernate.id.enhanced.SequenceStructure$1.getNextValue(SequenceStructure.java:102)
+	at org.hibernate.id.enhanced.PooledOptimizer.generate(PooledOptimizer.java:76)
+	at org.hibernate.id.enhanced.SequenceStyleGenerator.generate(SequenceStyleGenerator.java:555)
+	at org.hibernate.id.IdentifierGenerator.generate(IdentifierGenerator.java:147)
+	at org.hibernate.event.internal.AbstractSaveEventListener.generateId(AbstractSaveEventListener.java:153)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:124)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.entityIsTransient(DefaultSaveOrUpdateEventListener.java:182)
+	at org.hibernate.event.internal.DefaultSaveEventListener.performSaveOrUpdate(DefaultSaveEventListener.java:32)
+	at org.hibernate.event.internal.DefaultSaveOrUpdateEventListener.onSaveOrUpdate(DefaultSaveOrUpdateEventListener.java:81)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.fireSave(SessionImpl.java:656)
+	at org.hibernate.internal.SessionImpl.save(SessionImpl.java:648)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:68)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "profesor_seq" does not exist
+  Position: 16
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:61)
+	... 18 common frames omitted
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 23:04:16 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [predmet] ✘ Greška: Nema PK vrijednosti za tabelu 'profesor'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'profesor'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:126)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 23:04:16 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [student] ✘ Greška: Nema PK vrijednosti za tabelu 'smjer'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'smjer'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:126)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 23:04:16 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 20000 redova
+2026-05-25 23:04:16 [pool-1-thread-2] ERROR o.e.database.filler.TableFiller - [raspored] ✘ Greška: Nema PK vrijednosti za tabelu 'predmet'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'predmet'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:126)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 23:04:16 [pool-1-thread-3] ERROR o.e.database.filler.TableFiller - [ispit] ✘ Greška: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:126)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 23:04:16 [pool-1-thread-1] ERROR o.e.database.filler.TableFiller - [student_predmet] ✘ Greška: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+java.lang.IllegalStateException: Nema PK vrijednosti za tabelu 'student'. Provjeri redosljed punjenja.
+	at org.example.database.filler.FKCache.getRandomRow(FKCache.java:54)
+	at org.example.database.filler.TableFiller.buildJunctionRow(TableFiller.java:217)
+	at org.example.database.filler.TableFiller.buildRow(TableFiller.java:115)
+	at org.example.database.filler.TableFiller.fill(TableFiller.java:61)
+	at org.example.database.filler.ParallelFiller.lambda$fillAll$0(ParallelFiller.java:68)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+2026-05-25 23:04:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 23:10:22 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'postgres'
+2026-05-25 23:10:23 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:10:23 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 23:10:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 23:10:24 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 23:10:24 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 23:10:24 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 23:10:24 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 20000 redova
+2026-05-25 23:10:24 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 20000 redova
+2026-05-25 23:10:24 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 20000 redova
+2026-05-25 23:10:25 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/20000 redova...
+2026-05-25 23:10:25 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/20000 redova...
+2026-05-25 23:10:25 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 5000/20000 redova...
+2026-05-25 23:10:26 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/20000 redova...
+2026-05-25 23:10:26 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 10000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 3557ms
+2026-05-25 23:10:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 15000/20000 redova...
+2026-05-25 23:10:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 3664ms
+2026-05-25 23:10:28 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 20000/20000 redova...
+2026-05-25 23:10:28 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:28 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] ✔ Završeno za 4216ms
+2026-05-25 23:10:28 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 23:10:28 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 23:10:28 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 20000 redova
+2026-05-25 23:10:28 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 20000 redova
+2026-05-25 23:10:29 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 5000/20000 redova...
+2026-05-25 23:10:29 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 5000/20000 redova...
+2026-05-25 23:10:29 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 10000/20000 redova...
+2026-05-25 23:10:30 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 15000/20000 redova...
+2026-05-25 23:10:30 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 10000/20000 redova...
+2026-05-25 23:10:30 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 20000/20000 redova...
+2026-05-25 23:10:30 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:30 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] ✔ Završeno za 2070ms
+2026-05-25 23:10:30 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 15000/20000 redova...
+2026-05-25 23:10:31 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 20000/20000 redova...
+2026-05-25 23:10:31 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:31 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] ✔ Završeno za 2787ms
+2026-05-25 23:10:31 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 23:10:31 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 23:10:31 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 20000 redova
+2026-05-25 23:10:31 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 20000 redova
+2026-05-25 23:10:31 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 20000 redova
+2026-05-25 23:10:31 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 5000/20000 redova...
+2026-05-25 23:10:31 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 5000/20000 redova...
+2026-05-25 23:10:31 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 5000/20000 redova...
+2026-05-25 23:10:31 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 10000/20000 redova...
+2026-05-25 23:10:32 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 15000/20000 redova...
+2026-05-25 23:10:32 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 10000/20000 redova...
+2026-05-25 23:10:32 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 10000/20000 redova...
+2026-05-25 23:10:32 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 20000/20000 redova...
+2026-05-25 23:10:32 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:32 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] ✔ Završeno za 1370ms
+2026-05-25 23:10:32 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 15000/20000 redova...
+2026-05-25 23:10:32 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 15000/20000 redova...
+2026-05-25 23:10:33 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 20000/20000 redova...
+2026-05-25 23:10:33 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:33 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] ✔ Završeno za 2013ms
+2026-05-25 23:10:33 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 20000/20000 redova...
+2026-05-25 23:10:33 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Sacuvano 20000 PK redova u cache
+2026-05-25 23:10:33 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] ✔ Završeno za 2103ms
+2026-05-25 23:10:33 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
+2026-05-25 23:11:42 [main] ERROR org.example.Main - Greška: The connection attempt failed.
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:358)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:54)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:273)
+	at org.postgresql.Driver.makeConnection(Driver.java:446)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at org.example.Main.main(Main.java:39)
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:552)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:599)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:243)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:98)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:136)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:262)
+	... 7 common frames omitted
+2026-05-25 23:21:39 [main] ERROR org.example.Main - Greška: The connection attempt failed.
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:358)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:54)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:273)
+	at org.postgresql.Driver.makeConnection(Driver.java:446)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at org.example.Main.main(Main.java:39)
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:552)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:599)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:243)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:98)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:136)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:262)
+	... 7 common frames omitted
+2026-05-25 23:25:15 [main] INFO  o.e.database.schema.SchemaReader - Pronađeno 8 tabela u bazi 'fakultet'
+2026-05-25 23:25:16 [main] INFO  o.e.database.graph.DependencyGraph - Graf zavisnosti izgrađen — 3 nivoa
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000028: Support for `<hibernate-mappings/>` is deprecated [INPUT_STREAM : null]; migrate to orm.xml or mapping.xml, or enable `hibernate.transform_hbm_xml.enabled` for on the fly transformation
+2026-05-25 23:25:17 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-05-25 23:25:18 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 23:25:18 [main] INFO  o.e.database.config.HibernateUtil - SessionFactory kreiran za 8 tabela
+2026-05-25 23:25:18 [main] INFO  o.e.database.filler.ParallelFiller - ParallelFiller: 3 thread-ova
+2026-05-25 23:25:18 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 — tabele: [ucionica, profesor, smjer]
+2026-05-25 23:25:18 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Početak punjenja — 20000 redova
+2026-05-25 23:25:18 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Početak punjenja — 20000 redova
+2026-05-25 23:25:18 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Početak punjenja — 20000 redova
+2026-05-25 23:26:29 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 5000/20000 redova...
+2026-05-25 23:26:32 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 5000/20000 redova...
+2026-05-25 23:26:36 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 5000/20000 redova...
+2026-05-25 23:27:41 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 10000/20000 redova...
+2026-05-25 23:27:44 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 10000/20000 redova...
+2026-05-25 23:27:53 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 10000/20000 redova...
+2026-05-25 23:29:01 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 15000/20000 redova...
+2026-05-25 23:29:08 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 15000/20000 redova...
+2026-05-25 23:29:33 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 15000/20000 redova...
+2026-05-25 23:30:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Upisano 20000/20000 redova...
+2026-05-25 23:30:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] Sacuvano 20000 PK redova u cache
+2026-05-25 23:30:27 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ucionica] ✔ Završeno za 308564ms
+2026-05-25 23:30:35 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Upisano 20000/20000 redova...
+2026-05-25 23:30:35 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] Sacuvano 20000 PK redova u cache
+2026-05-25 23:30:35 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [smjer] ✔ Završeno za 316826ms
+2026-05-25 23:30:50 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Upisano 20000/20000 redova...
+2026-05-25 23:30:50 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] Sacuvano 20000 PK redova u cache
+2026-05-25 23:30:50 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [profesor] ✔ Završeno za 331889ms
+2026-05-25 23:30:50 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 0 završen.
+2026-05-25 23:30:50 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 — tabele: [student, predmet]
+2026-05-25 23:30:50 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Početak punjenja — 20000 redova
+2026-05-25 23:30:50 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Početak punjenja — 20000 redova
+2026-05-25 23:32:03 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 5000/20000 redova...
+2026-05-25 23:32:06 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 5000/20000 redova...
+2026-05-25 23:33:05 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 10000/20000 redova...
+2026-05-25 23:33:13 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 10000/20000 redova...
+2026-05-25 23:34:12 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 15000/20000 redova...
+2026-05-25 23:34:28 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 15000/20000 redova...
+2026-05-25 23:35:25 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Upisano 20000/20000 redova...
+2026-05-25 23:35:25 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 23:35:25 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [predmet] ✔ Završeno za 275017ms
+2026-05-25 23:39:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Upisano 20000/20000 redova...
+2026-05-25 23:39:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] Sacuvano 20000 PK redova u cache
+2026-05-25 23:39:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [student] ✔ Završeno za 506327ms
+2026-05-25 23:39:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 1 završen.
+2026-05-25 23:39:16 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 — tabele: [raspored, student_predmet, ispit]
+2026-05-25 23:39:16 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Početak punjenja — 20000 redova
+2026-05-25 23:39:16 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Početak punjenja — 20000 redova
+2026-05-25 23:39:16 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Početak punjenja — 20000 redova
+2026-05-25 23:39:50 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 5000/20000 redova...
+2026-05-25 23:40:22 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 10000/20000 redova...
+2026-05-25 23:40:24 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 5000/20000 redova...
+2026-05-25 23:40:31 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 5000/20000 redova...
+2026-05-25 23:40:54 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 15000/20000 redova...
+2026-05-25 23:41:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Upisano 20000/20000 redova...
+2026-05-25 23:41:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] Sacuvano 20000 PK redova u cache
+2026-05-25 23:41:27 [pool-1-thread-3] INFO  o.e.database.filler.TableFiller - [student_predmet] ✔ Završeno za 130210ms
+2026-05-25 23:41:32 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 10000/20000 redova...
+2026-05-25 23:41:40 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 10000/20000 redova...
+2026-05-25 23:42:37 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 15000/20000 redova...
+2026-05-25 23:42:47 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 15000/20000 redova...
+2026-05-25 23:43:42 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Upisano 20000/20000 redova...
+2026-05-25 23:43:42 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] Sacuvano 20000 PK redova u cache
+2026-05-25 23:43:42 [pool-1-thread-2] INFO  o.e.database.filler.TableFiller - [raspored] ✔ Završeno za 265499ms
+2026-05-25 23:43:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Upisano 20000/20000 redova...
+2026-05-25 23:43:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] Sacuvano 20000 PK redova u cache
+2026-05-25 23:43:53 [pool-1-thread-1] INFO  o.e.database.filler.TableFiller - [ispit] ✔ Završeno za 276552ms
+2026-05-25 23:43:53 [main] INFO  o.e.database.filler.ParallelFiller - Nivo 2 završen.
